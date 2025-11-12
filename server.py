@@ -17,7 +17,7 @@ def create_checkout_session():
         checkout_session = stripe.checkout.Session.create(
             line_items=[
                 {
-                    'price': '*****************************',
+                    'price': '*****************************', # Replace for your PRICE_ID of the specific product on https://dashboard.stripe.com/acct_1SSMlE7cSwrvL6o2/test/products?active=true
                     'quantity': 1,
                 },
             ],
